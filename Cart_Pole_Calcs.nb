@@ -1,0 +1,131 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.1' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[      4359,        123]
+NotebookOptionsPosition[      3561,        101]
+NotebookOutlinePosition[      3966,        117]
+CellTagsIndexPosition[      3923,        114]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+Cell[BoxData[
+ RowBox[{"ClearAll", "[", "\"\<Global`*\>\"", "]"}]], "Input",
+ CellChangeTimes->{{3.961263404051977*^9, 3.961263409991848*^9}, {
+  3.961263484676668*^9, 3.961263485445772*^9}},
+ CellLabel->"In[4]:=",ExpressionUUID->"09372416-68d7-4d44-be92-ba03c1db95af"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"(*", 
+   RowBox[{"Motor", " ", "Torque", " ", "Spec"}], "*)"}], 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{"Cylindrical", " ", "Mass"}], "*)"}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"\[Rho]steel", " ", "=", " ", "490"}], ";"}], " ", 
+   RowBox[{"(*", 
+    RowBox[{"lb", "/", 
+     RowBox[{"ft", "^", "3"}]}], "*)"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"\[Rho]steelInch", " ", "=", " ", 
+     RowBox[{"490", "*", 
+      RowBox[{"(", 
+       RowBox[{"1", "/", 
+        SuperscriptBox["12", "3"]}], ")"}]}]}], ";"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"diam", " ", "=", " ", "0.75"}], ";"}], " ", 
+   RowBox[{"(*", "inch", "*)"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"m", " ", "=", " ", "0.1"}], ";"}], " ", 
+   RowBox[{"(*", "lb", "*)"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"V", " ", "=", " ", 
+     RowBox[{"m", "/", "\[Rho]steelInch"}]}], ";"}], " ", 
+   RowBox[{"(*", 
+    SuperscriptBox["in", "3"], "*)"}], "\[IndentingNewLine]", 
+   RowBox[{"h", " ", "=", " ", 
+    FractionBox["V", 
+     RowBox[{"\[Pi]", "*", 
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"diam", "/", "2"}], ")"}], "2"]}]]}], " ", 
+   RowBox[{"(*", "in", "*)"}], "\[IndentingNewLine]", 
+   "\[IndentingNewLine]"}]}]], "Input",
+ CellChangeTimes->{{3.9612634141727657`*^9, 3.9612635433392735`*^9}, {
+  3.9612636861632137`*^9, 3.961263769753809*^9}, {3.9612638032175827`*^9, 
+  3.961263878481903*^9}, {3.961263970225212*^9, 3.9612639837473927`*^9}},
+ CellLabel->"In[25]:=",ExpressionUUID->"327a6a1e-b122-7040-9e90-abdf0b697911"],
+
+Cell[BoxData["0.7982432411074327`"], "Output",
+ CellChangeTimes->{
+  3.961263878820778*^9, {3.961263972268774*^9, 3.961263984297945*^9}, 
+   3.9613707027913322`*^9},
+ CellLabel->"Out[30]=",ExpressionUUID->"87ade788-de0f-044b-99a0-a9d0353979ed"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"(*", "Torque", "*)"}], "\[IndentingNewLine]", 
+  RowBox[{"\[Tau]Motor", "  ", "=", " ", 
+   RowBox[{"0.1", "*", "32.2", "*", 
+    RowBox[{"0.28", "/", "12", " ", 
+     RowBox[{"(*", 
+      RowBox[{"lbm", "*", 
+       RowBox[{
+        RowBox[{"ft", "^", "2"}], "/", 
+        RowBox[{"s", "^", "2"}]}]}], "*)"}]}]}]}]}]], "Input",
+ CellChangeTimes->{{3.9613707050614166`*^9, 3.961370738612524*^9}, {
+  3.9613734750983334`*^9, 3.961373501775812*^9}, {3.9613735883243656`*^9, 
+  3.96137361479298*^9}},
+ CellLabel->"In[32]:=",ExpressionUUID->"5275179e-96dc-8145-a9de-1ce393aa2340"],
+
+Cell[BoxData["0.07513333333333336`"], "Output",
+ CellChangeTimes->{3.961373615505726*^9},
+ CellLabel->"Out[32]=",ExpressionUUID->"b00ad576-4937-984e-8cc8-7176b7984f7b"]
+}, Open  ]]
+},
+WindowSize->{569.25, 624.75},
+WindowMargins->{{429, Automatic}, {87, Automatic}},
+FrontEndVersion->"14.1 for Microsoft Windows (64-bit) (July 16, 2024)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"615e14de-6466-0349-8547-9dfe3abc09a7"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[554, 20, 269, 4, 28, "Input",ExpressionUUID->"09372416-68d7-4d44-be92-ba03c1db95af"],
+Cell[CellGroupData[{
+Cell[848, 28, 1631, 41, 224, "Input",ExpressionUUID->"327a6a1e-b122-7040-9e90-abdf0b697911"],
+Cell[2482, 71, 244, 4, 32, "Output",ExpressionUUID->"87ade788-de0f-044b-99a0-a9d0353979ed"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[2763, 80, 611, 14, 47, "Input",ExpressionUUID->"5275179e-96dc-8145-a9de-1ce393aa2340"],
+Cell[3377, 96, 168, 2, 32, "Output",ExpressionUUID->"b00ad576-4937-984e-8cc8-7176b7984f7b"]
+}, Open  ]]
+}
+]
+*)
+
